@@ -1,6 +1,6 @@
 # my-pre-work: preliminary analyses (not used at the Data Lab)
 
-Exploratory analyses prepared before the **Global Fishing Watch Mediterranean Data Lab** (20-21 October 2026). They were meant to support two possible topics:
+Exploratory analyses prepared before the **Global Fishing Watch Mediterranean Data Lab** (Rome, 20-22 October 2026). They were meant to support two possible topics:
 
 1. Predicting fishing effort from AIS and SAR data with environmental and climate covariates.
 2. Fishing in relation to marine protected area placement and establishment date.
