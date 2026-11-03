@@ -1,6 +1,6 @@
 ---
-title: "Climate, environment and AIS fishing effort in GSA 6"
-subtitle: "Species distributions, marine heatwaves and a climate-fisheries vulnerability index for northern Spain. Working group report, Global Fishing Watch Mediterranean Data Lab"
+title: "Climate, environment and AIS fishing effort"
+subtitle: "Species distributions, marine heatwaves and trawling in northern Spain (GSA 6) and the Adriatic (GSAs 17-18). Working group report, Global Fishing Watch Mediterranean Data Lab"
 author: "climate-env-ais working group"
 date: today
 format:
