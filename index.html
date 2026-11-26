@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GFW Mediterranean Data Lab</title>
+<style>
+:root{--bg:#f4f8fb;--ink:#0b2a3c;--muted:#4a6577;--card:#fff;--line:#d3e2ec;--accent:#0b6e8a;--accent2:#e07a2e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:linear-gradient(135deg,#0b2a3c,#0b6e8a);color:#fff;padding:56px 16px 44px}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+h1{margin:0 0 6px;font-size:clamp(26px,5vw,38px);line-height:1.15}
+header p{margin:0;opacity:.9}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:36px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+a.card{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 18px;color:inherit;text-decoration:none;transition:transform .12s,box-shadow .12s}
+a.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(11,42,60,.12)}
+a.card.alt{border-left-color:var(--accent2)}
+.card b{display:block;font-size:17px;margin-bottom:4px}
+.card span{color:var(--muted);font-size:14px}
+footer{color:var(--muted);font-size:13px;padding:40px 0 32px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>GFW Mediterranean Data Lab</h1>
+<p>Rome, Italy - 20-22 October 2026 - climate-env-ais working group</p>
+</div></header>
+<main class="wrap">
+<h2>climate-env-ais: Lab outputs</h2>
+<div class="grid">
+<a class="card" href="climate-env-ais/Quarto_report_CLIMATE-ENV-AIS.html"><b>Report</b><span>Full Quarto report: methods, figures and tables.</span></a>
+<a class="card" href="climate-env-ais/Quarto_slides_CLIMATE-ENV-AIS.html"><b>Main slides</b><span>Presentation of the working group results.</span></a>
+<a class="card" href="climate-env-ais/Quarto_slides_2C_red_mullet.html"><b>Section 2c slides</b><span>Red mullet species distribution model deck.</span></a>
+</div>
+<h2>Other</h2>
+<div class="grid">
+<a class="card alt" href="my-pre-work/index.html"><b>Pre-work report</b><span>Preliminary AIS/SAR analyses prepared before the Lab.</span></a>
+<a class="card alt" href="https://github.com/TheophileMt92/gfw-med-data-lab"><b>Code on GitHub</b><span>Scripts, data outputs and Quarto sources.</span></a>
+</div>
+</main>
+<footer class="wrap">Théophile Mouton</footer>
+</body>
+</html>
